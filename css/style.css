@@ -825,6 +825,18 @@ button:focus-visible {
     background: linear-gradient(145deg, rgba(217, 119, 6, 0.28), rgba(8, 14, 29, 0.9));
 }
 
+.project-link {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--c-cyan-light);
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
 .project-info {
     padding: 24px;
 }
