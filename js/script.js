@@ -16,6 +16,7 @@
 
     /* ---------- Theme toggle ---------- */
     const themeBtn = $(".theme-btn");
+    let themeTimer;
     const syncThemeLabel = () => {
         const dark = root.getAttribute("data-theme") !== "light";
         themeBtn.textContent = dark ? "LIGHT" : "DARK";
@@ -23,6 +24,11 @@
     };
     themeBtn.addEventListener("click", () => {
         const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+        if (!reduceMotion.matches) {
+            root.classList.add("theme-anim");
+            clearTimeout(themeTimer);
+            themeTimer = setTimeout(() => root.classList.remove("theme-anim"), 400);
+        }
         root.setAttribute("data-theme", next);
         try { localStorage.setItem("theme", next); } catch (e) { }
         syncThemeLabel();
@@ -39,6 +45,7 @@
         menuBtn.setAttribute("aria-expanded", String(open));
         menuLabel.textContent = open ? "CLOSE" : "MENU";
         document.body.style.overflow = open ? "hidden" : "";
+        document.body.classList.toggle("menu-open", open);
     };
     menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
     $$("a", menu).forEach((a) => a.addEventListener("click", () => setMenu(false)));
@@ -164,7 +171,7 @@
             const st = ScrollTrigger.create({
                 trigger: showcase,
                 start: "top top",
-                end: () => "+=" + Math.round(window.innerHeight * 0.8 * n),
+                end: () => "+=" + Math.round(Math.min(3200, Math.max(2800, window.innerHeight * 0.7 * n))),
                 pin: true,
                 anticipatePin: 1,
                 invalidateOnRefresh: true,

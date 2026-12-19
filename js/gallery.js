@@ -25,7 +25,7 @@
     const closeBtn = box.querySelector(".lb-close");
     const prevBtn = box.querySelector(".lb-prev");
     const nextBtn = box.querySelector(".lb-next");
-    let items = [], index = 0, title = "", opener = null;
+    let items = [], index = 0, title = "", opener = null, clearTimer;
 
     const preload = (i) => {
         const item = items[(i + items.length) % items.length];
@@ -52,6 +52,7 @@
         if (!items.length) return;
         title = trigger.dataset.title || "";
         opener = trigger;
+        clearTimeout(clearTimer);
         show(0);
         box.classList.add("open");
         box.setAttribute("aria-hidden", "false");
@@ -63,7 +64,9 @@
         box.classList.remove("open");
         box.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
-        img.removeAttribute("src");
+        // clear the image only after the fade-out finishes (no broken-image flash)
+        clearTimeout(clearTimer);
+        clearTimer = setTimeout(() => { if (!box.classList.contains("open")) img.removeAttribute("src"); }, 350);
         if (opener) opener.focus();
     };
 
