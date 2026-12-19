@@ -3,30 +3,30 @@
    ========================================================================== */
 :root {
     /* Colors */
-    --c-bg: #050814;
-    --c-text: #eef3ff;
-    --c-muted: #8e9bb3;
-    --c-muted-2: #7e8ba3;
-    --c-muted-3: #7f8ba2;
-    --c-muted-4: #71809b;
+    --c-bg: #07110e;
+    --c-text: #ecfdf5;
+    --c-muted: #8fa89d;
+    --c-muted-2: #7e988d;
+    --c-muted-3: #7f998e;
+    --c-muted-4: #6f8b7f;
 
-    --c-blue: #2563eb;
-    --c-blue-light: #38bdf8;
-    --c-blue-soft: #60a5fa;
-    --c-indigo: #4f46e5;
-    --c-purple: #7c3aed;
-    --c-purple-light: #a78bfa;
-    --c-violet: #a855f7;
-    --c-cyan: #22d3ee;
-    --c-cyan-light: #67e8f9;
-    --c-cyan-lighter: #7dd3fc;
+    --c-blue: #10b981;
+    --c-blue-light: #34d399;
+    --c-blue-soft: #6ee7b7;
+    --c-indigo: #059669;
+    --c-purple: #4d7c0f;
+    --c-purple-light: #a3e635;
+    --c-violet: #84cc16;
+    --c-cyan: #2dd4bf;
+    --c-cyan-light: #5eead4;
+    --c-cyan-lighter: #99f6e4;
     --c-green: #34d399;
 
-    --c-border: #18243c;
-    --c-border-soft: rgba(148, 163, 184, 0.08);
-    --c-border-blue: rgba(96, 165, 250, 0.2);
-    --c-card-bg: #080e1d;
-    --c-nav-bg: rgba(5, 8, 20, 0.7);
+    --c-border: #1b3029;
+    --c-border-soft: rgba(148,176,163, 0.08);
+    --c-border-blue: rgba(110,231,183, 0.2);
+    --c-card-bg: #0d1b17;
+    --c-nav-bg: rgba(7,17,14, 0.7);
 
     /* Layout */
     --wrap: 1500px;
@@ -34,12 +34,12 @@
 
     /* Gradients */
     --grad-btn: linear-gradient(135deg, var(--c-blue), var(--c-indigo));
-    --grad-title: linear-gradient(90deg, #fff, #6da7ff, var(--c-purple-light));
+    --grad-title: linear-gradient(90deg, #fff, #6ee7b7, var(--c-purple-light));
 
     /* Effects */
     --blur-glass: blur(16px);
-    --shadow-btn: 0 10px 35px rgba(37, 99, 235, 0.2);
-    --shadow-btn-hover: 0 16px 45px rgba(37, 99, 235, 0.3);
+    --shadow-btn: 0 10px 35px rgba(16,185,129, 0.2);
+    --shadow-btn-hover: 0 16px 45px rgba(16,185,129, 0.3);
     --ease: 0.3s ease;
 }
 
@@ -68,8 +68,8 @@ body::before {
     position: fixed;
     inset: 0;
     background:
-        radial-gradient(circle at 75% 15%, rgba(37, 99, 235, 0.16), transparent 28%),
-        radial-gradient(circle at 10% 80%, rgba(124, 58, 237, 0.1), transparent 28%);
+        radial-gradient(circle at 75% 15%, rgba(16,185,129, 0.16), transparent 28%),
+        radial-gradient(circle at 10% 80%, rgba(132,204,22, 0.1), transparent 28%);
     pointer-events: none;
     z-index: -2;
 }
@@ -89,7 +89,7 @@ body::before {
     left: 0;
     height: 3px;
     width: 0;
-    background: linear-gradient(90deg, var(--c-cyan), #6366f1, var(--c-violet));
+    background: linear-gradient(90deg, var(--c-cyan), #10b981, var(--c-violet));
     z-index: 2000;
     will-change: width;
 }
@@ -118,13 +118,13 @@ body::before {
 .loader-name {
     letter-spacing: 8px;
     font-size: 12px;
-    color: #8da4cf;
+    color: #8fbfa9;
 }
 
 .loader-line {
     width: 220px;
     height: 2px;
-    background: #17213b;
+    background: #1a2e27;
     margin-top: 25px;
     overflow: hidden;
 }
@@ -183,7 +183,7 @@ body::before {
     display: block;
     font-size: 7px;
     letter-spacing: 5px;
-    color: #5da9ff;
+    color: #34d399;
 }
 
 .nav-links {
@@ -202,7 +202,7 @@ body::before {
 }
 
 .nav-links a {
-    color: #c8d2e7;
+    color: #c8e6d7;
     text-decoration: none;
     font-size: 13px;
     position: relative;
@@ -273,6 +273,8 @@ button:focus-visible {
     border: 0;
     color: #fff;
     font-size: 24px;
+    min-width: 44px;
+    min-height: 44px;
 }
 
 /* ==========================================================================
@@ -302,8 +304,8 @@ button:focus-visible {
     position: absolute;
     inset: 0;
     background-image:
-        linear-gradient(rgba(56, 189, 248, 0.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(56, 189, 248, 0.025) 1px, transparent 1px);
+        linear-gradient(rgba(52,211,153, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(52,211,153, 0.025) 1px, transparent 1px);
     background-size: 60px 60px;
     -webkit-mask-image: linear-gradient(to bottom, #000, transparent 85%);
     mask-image: linear-gradient(to bottom, #000, transparent 85%);
@@ -312,7 +314,7 @@ button:focus-visible {
 .eyebrow,
 .section-label {
     display: inline-block;
-    color: #69b8ff;
+    color: #6ee7b7;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -320,14 +322,14 @@ button:focus-visible {
 
 .eyebrow {
     padding: 9px 14px;
-    border: 1px solid rgba(56, 189, 248, 0.25);
+    border: 1px solid rgba(52,211,153, 0.25);
     border-radius: 20px;
-    background: rgba(56, 189, 248, 0.05);
+    background: rgba(52,211,153, 0.05);
 }
 
 .hello {
     margin-top: 25px;
-    color: #a9b6cc;
+    color: #a9c4b8;
     font-size: 22px;
 }
 
@@ -352,7 +354,7 @@ button:focus-visible {
 
 .hero-copy h2 {
     font-size: clamp(17px, 2vw, 21px);
-    color: #d7e0f1;
+    color: #d7f0e4;
 }
 
 .hero-copy h2 i {
@@ -381,7 +383,7 @@ button:focus-visible {
 
 .btn.ghost {
     background: rgba(255, 255, 255, 0.02);
-    border-color: rgba(148, 163, 184, 0.25);
+    border-color: rgba(148,176,163, 0.25);
 }
 
 .socials {
@@ -393,11 +395,11 @@ button:focus-visible {
 .socials a {
     width: 38px;
     height: 38px;
-    border: 1px solid #202b44;
+    border: 1px solid #264036;
     border-radius: 50%;
     display: grid;
     place-items: center;
-    color: #a9b6cc;
+    color: #a9c4b8;
     text-decoration: none;
     font-size: 11px;
     transition: color var(--ease), border-color var(--ease), transform var(--ease);
@@ -420,9 +422,9 @@ button:focus-visible {
     width: 410px;
     height: 520px;
     border-radius: 220px 220px 25px 25px;
-    border: 1px solid rgba(96, 165, 250, 0.35);
-    background: linear-gradient(145deg, rgba(30, 64, 175, 0.3), rgba(15, 23, 42, 0.8));
-    box-shadow: 0 0 100px rgba(37, 99, 235, 0.18), inset 0 0 80px rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(110,231,183, 0.35);
+    background: linear-gradient(145deg, rgba(4,120,87, 0.3), rgba(13,27,23, 0.8));
+    box-shadow: 0 0 100px rgba(16,185,129, 0.18), inset 0 0 80px rgba(52,211,153, 0.08);
     position: relative;
     z-index: 2;
     overflow: hidden;
@@ -433,8 +435,8 @@ button:focus-visible {
     display: grid;
     place-items: center;
     background:
-        radial-gradient(circle at 50% 35%, rgba(59, 130, 246, 0.4), transparent 28%),
-        linear-gradient(160deg, #111827, #030712);
+        radial-gradient(circle at 50% 35%, rgba(16,185,129, 0.4), transparent 28%),
+        linear-gradient(160deg, #10201b, #030907);
     font-size: 110px;
     font-weight: 800;
     color: rgba(255, 255, 255, 0.9);
@@ -448,14 +450,14 @@ button:focus-visible {
     position: absolute;
     border-radius: 50%;
     filter: blur(2px);
-    border: 1px solid rgba(96, 165, 250, 0.5);
+    border: 1px solid rgba(110,231,183, 0.5);
     will-change: transform;
 }
 
 .orb-one {
     width: 500px;
     height: 500px;
-    box-shadow: 0 0 80px rgba(37, 99, 235, 0.3);
+    box-shadow: 0 0 80px rgba(16,185,129, 0.3);
     animation: spin 18s linear infinite;
 }
 
@@ -471,7 +473,7 @@ button:focus-visible {
     position: absolute;
     width: 600px;
     height: 400px;
-    background: radial-gradient(ellipse, rgba(37, 99, 235, 0.2), transparent 65%);
+    background: radial-gradient(ellipse, rgba(16,185,129, 0.2), transparent 65%);
 }
 
 @keyframes spin {
@@ -484,7 +486,7 @@ button:focus-visible {
 .availability {
     position: absolute;
     z-index: 4;
-    background: rgba(8, 13, 29, 0.85);
+    background: rgba(7,17,14, 0.85);
     border: 1px solid var(--c-border-blue);
     -webkit-backdrop-filter: var(--blur-glass);
     backdrop-filter: var(--blur-glass);
@@ -563,7 +565,7 @@ button:focus-visible {
 .projects h2 span,
 .contact h2 span,
 .skills h2 span {
-    color: #5da9ff;
+    color: #34d399;
 }
 
 .about p,
@@ -577,7 +579,7 @@ button:focus-visible {
 .text-link {
     display: inline-block;
     margin-top: 25px;
-    color: #69b8ff;
+    color: #6ee7b7;
     text-decoration: none;
     font-size: 14px;
 }
@@ -592,7 +594,7 @@ button:focus-visible {
     padding: 30px;
     border: 1px solid var(--c-border);
     border-radius: 16px;
-    background: linear-gradient(145deg, rgba(15, 23, 42, 0.8), rgba(7, 12, 25, 0.5));
+    background: linear-gradient(145deg, rgba(13,27,23, 0.8), rgba(6,14,11, 0.5));
     transition: transform 0.4s ease, border-color 0.4s ease;
 }
 
@@ -639,7 +641,7 @@ button:focus-visible {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(120deg, transparent, rgba(56, 189, 248, 0.08), transparent);
+    background: linear-gradient(120deg, transparent, rgba(52,211,153, 0.08), transparent);
     transform: translateX(-100%);
     transition: transform 0.5s ease;
 }
@@ -675,7 +677,7 @@ button:focus-visible {
 .timeline {
     max-width: 900px;
     margin: auto;
-    border-left: 1px solid #25314b;
+    border-left: 1px solid #2a463b;
 }
 
 .timeline article {
@@ -747,12 +749,12 @@ button:focus-visible {
 .project-card:hover {
     transform: translateY(-10px);
     border-color: var(--c-blue);
-    box-shadow: 0 25px 70px rgba(37, 99, 235, 0.13);
+    box-shadow: 0 25px 70px rgba(16,185,129, 0.13);
 }
 
 .project-card.featured {
-    border-color: rgba(56, 189, 248, 0.35);
-    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.08);
+    border-color: rgba(52,211,153, 0.35);
+    box-shadow: 0 0 0 1px rgba(52,211,153, 0.08);
 }
 
 .project-art {
@@ -771,8 +773,8 @@ button:focus-visible {
     inset: 15px;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 10px;
-    background: linear-gradient(145deg, rgba(37, 99, 235, 0.2), rgba(8, 14, 29, 0.8));
-    box-shadow: inset 0 0 50px rgba(56, 189, 248, 0.06);
+    background: linear-gradient(145deg, rgba(16,185,129, 0.2), rgba(7,17,14, 0.8));
+    box-shadow: inset 0 0 50px rgba(52,211,153, 0.06);
 }
 
 .project-art>* {
@@ -792,7 +794,7 @@ button:focus-visible {
 
 .project-art i {
     font-size: 10px;
-    color: #94a3b8;
+    color: #94b0a3;
     font-style: normal;
     margin-top: 5px;
 }
@@ -810,24 +812,25 @@ button:focus-visible {
 }
 
 .dashboard::before {
-    background: linear-gradient(145deg, rgba(124, 58, 237, 0.3), rgba(8, 14, 29, 0.9));
+    background: linear-gradient(145deg, rgba(132,204,22, 0.3), rgba(7,17,14, 0.9));
 }
 
 .support::before {
-    background: linear-gradient(145deg, rgba(16, 185, 129, 0.2), rgba(8, 14, 29, 0.9));
+    background: linear-gradient(145deg, rgba(16, 185, 129, 0.2), rgba(7,17,14, 0.9));
 }
 
 .geofence::before {
-    background: linear-gradient(145deg, rgba(20, 184, 166, 0.32), rgba(8, 14, 29, 0.9));
+    background: linear-gradient(145deg, rgba(20, 184, 166, 0.32), rgba(7,17,14, 0.9));
 }
 
 .club::before {
-    background: linear-gradient(145deg, rgba(217, 119, 6, 0.28), rgba(8, 14, 29, 0.9));
+    background: linear-gradient(145deg, rgba(217, 119, 6, 0.28), rgba(7,17,14, 0.9));
 }
 
 .project-link {
     display: inline-block;
-    margin-top: 16px;
+    margin-top: 8px;
+    padding: 10px 0;
     font-size: 13px;
     font-weight: 600;
     color: var(--c-cyan-light);
@@ -860,8 +863,8 @@ button:focus-visible {
 
 .tags span {
     font-size: 10px;
-    color: #8eb8ff;
-    background: #101b33;
+    color: #a7f3d0;
+    background: #13271f;
     padding: 5px 9px;
     border-radius: 5px;
 }
@@ -871,9 +874,9 @@ button:focus-visible {
    ========================================================================== */
 .contact-card {
     padding: 55px;
-    border: 1px solid #1c2943;
+    border: 1px solid #21382f;
     border-radius: 22px;
-    background: radial-gradient(circle at 80% 20%, rgba(99, 102, 241, 0.13), transparent 35%), var(--c-card-bg);
+    background: radial-gradient(circle at 80% 20%, rgba(16,185,129, 0.13), transparent 35%), var(--c-card-bg);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -889,7 +892,7 @@ button:focus-visible {
 }
 
 footer {
-    color: #5f6d85;
+    color: #5d7a6e;
     font-size: 11px;
     text-align: center;
     margin-top: 55px;
@@ -927,7 +930,7 @@ footer {
         top: 74px;
         left: 0;
         right: 0;
-        background: rgba(5, 8, 20, 0.96);
+        background: rgba(7,17,14, 0.96);
         padding: 25px 7%;
         display: none;
         flex-direction: column;
@@ -1087,7 +1090,7 @@ footer {
     padding: 0;
     border: 0;
     border-bottom: 1px solid var(--c-border);
-    background: #0b1224;
+    background: #10201b;
     cursor: zoom-in;
     font: inherit;
     color: inherit;
@@ -1119,7 +1122,7 @@ footer {
     font-size: 10px;
     letter-spacing: 1px;
     color: #fff;
-    background: rgba(5, 8, 20, 0.78);
+    background: rgba(7,17,14, 0.78);
     border: 1px solid rgba(255, 255, 255, 0.18);
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
@@ -1158,7 +1161,7 @@ footer {
     justify-content: center;
     gap: 14px;
     padding: 56px 16px 24px;
-    background: rgba(3, 5, 12, 0.94);
+    background: rgba(3,9,7, 0.94);
     -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
 }
@@ -1181,11 +1184,11 @@ footer {
     object-fit: contain;
     border-radius: 12px;
     border: 1px solid var(--c-border);
-    background: #0b1224;
+    background: #10201b;
 }
 
 .lightbox-bar {
-    color: #cbd5e1;
+    color: #cbe0d6;
     font-size: 13px;
     text-align: center;
 }
